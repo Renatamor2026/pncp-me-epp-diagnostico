@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se usar estes scripts, cite como abaixo."
+title: "Scripts para diagnóstico da exclusividade ME/EPP (LC 123/2006, art. 48) em pregões eletrônicos a partir do PNCP"
+authors:
+  - family-names: "Moreira"
+    given-names: "Renata"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+# Acrescente a URL do repositório depois de publicá-lo:
+# repository-code: "https://github.com/SEU-USUARIO/pncp-me-epp-diagnostico"
