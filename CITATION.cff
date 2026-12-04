@@ -5,7 +5,6 @@ authors:
   - family-names: "Moreira"
     given-names: "Renata"
 version: "1.0.0"
-date-released: "2026-12-01"
+date-released: "2026-12-03"
 license: MIT
-# Acrescente a URL do repositório depois de publicá-lo:
-# repository-code: "https://github.com/SEU-USUARIO/pncp-me-epp-diagnostico"
+repository-code: "https://github.com/Renatamor2026/pncp-me-epp-diagnostico"
